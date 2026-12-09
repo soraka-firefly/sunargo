@@ -1,0 +1,6 @@
+{
+  "name": "MekongSun Agro OEM",
+  "description": "Nhà máy gia công trái cây sấy khô & snack lành mạnh chuẩn xuất khẩu BRCGS, FDA, ISO 22000 tại Đồng bằng sông Cửu Long.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
